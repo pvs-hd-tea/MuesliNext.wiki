@@ -12,11 +12,17 @@ Helper functions for fetching the data, json parsing, etc. could be found in src
 
 Our repository can be cloned via: 
 * git clone git@github.com:pvs-hd-tea/MuesliNext.git
+
 or via:
+
 * git clone https://github.com/pvs-hd-tea/MuesliNext.git. 
+
 Then all dependencies can be installed via: 
+
 * npm install 
+
 and the app can be run with 
+
 * npm run dev.
 
 All code is checked by EsLint, so commits are only possible when the code is e.g. linted and correctly formatted (automatic formatting of the code is possible with npm run format).
