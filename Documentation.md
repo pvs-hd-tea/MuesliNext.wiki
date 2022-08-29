@@ -1,5 +1,3 @@
-# Welcome to the MuesliNext wiki!
-
 In this documentation we describe the main highlights for further development of WebAppGenerator. With WebAppGenerator the user can create his own website without any programming knowledge, which contains different types of Widgets and can be connected to databases.
 
 The "Intutable" project (https://gitlab.com/intutable/intutable.gitlab.io and https://intutable.gitlab.io/) is used to create the back-end where the database is stored. The path for the back-end code is the following: _src/backend_. For more information about configuring the intutable-plugins, see https://github.com/pvs-hd-tea/MuesliNext/wiki/Intutable-and-SWR.
