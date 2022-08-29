@@ -28,4 +28,4 @@ and the app can be run with
 All code is checked by EsLint, so commits are only possible when the code is e.g. linted and correctly formatted (automatic formatting of the code is possible with **npm run** format).
 
 
-
+![WebAppScheme](https://github.com/pvs-hd-tea/MuesliNext/blob/develop/static/WebAppScheme.png)
