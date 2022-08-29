@@ -6,7 +6,7 @@ The "Intutable" project (https://gitlab.com/intutable/intutable.gitlab.io and ht
 
 The generation of the pages is possible with the React framework and the open source WYSIWYG content editor Editor.js. The code is located under _src/components/internal_ and can be customized according to your own requirements. So far, the information about the generated pages is stored in a json file and this could be exported, or imported. More about this in _src/components/internal/General.tsx_.
 
-The _src/components/widgets_ path contains all static and dynamic widgets that we have implemented. These are widgets that have not yet been implemented by Editor.js or those that should be customized to meet our requirements. The code structure of the widgets we implemented follows the structure of the editorjs-plugins (read more in ...link...).
+The _src/components/widgets_ path contains all static and dynamic widgets that we have implemented. These are widgets that have not yet been implemented by Editor.js or those that should be customized to meet our requirements. The code structure of the widgets we implemented follows the structure of the editorjs-plugins (read more in https://github.com/pvs-hd-tea/MuesliNext/wiki/EdtorJS).
 
 Helper functions for fetching the data, json parsing, etc. could be found in _src/data_.
 
